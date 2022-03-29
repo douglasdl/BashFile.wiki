@@ -2,36 +2,59 @@
 
 ## Change Directory
 Go to root  
-`cd`  
+```sh
+cd
+```  
 
 Go to home  
-`cd ~`
+```sh
+cd ~
+```
 
 Go to <folder>  
-`cd <folder>`  
+```sh
+cd <folder>
+```  
 
-`cd .`  
+```sh
+cd .
+```  
 
 Go back one level folder  
-`cd ..`  
+```sh
+cd ..
+```  
 
 
 
 ## Basics  
 Calls a batch file from another one  
-`call`  
+```sh
+call
+```  
 Change directory  
-`cd`  
+```shcd
+```  
 Clear screen  
-`cls`  
+```sh
+cls
+```  
 Start command prompt  
-`cmd`  
+```sh
+cmd
+```  
 change console color  
-`color`  
+```sh
+color
+```  
 Show/set date  
-`date`  
+```sh
+date
+```  
 List directory content  
-`dir`  
+```sh
+dir
+```  
 Text output  
 `echo`  
 Exits the command prompt or a batch file  
