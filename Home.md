@@ -56,139 +56,270 @@ List directory content
 dir
 ```  
 Text output  
-`echo`  
+```sh
+echo
+```  
 Exits the command prompt or a batch file  
-`exit`  
+```sh
+exit
+```  
 Find files  
-`find`  
+```sh
+find
+```  
 Display host name  
-`hostname`  
+```sh
+hostname
+```  
 Pauses the execution of a batch file and shows a message  
-`pause`  
+```sh
+pause
+```  
 Start a program as another user  
-`runas`  
+```sh
+runas
+```  
 Shutdown the computer  
-`shutdown`  
+```sh
+shutdown
+```  
 Sort the screen output  
-`sort`  
+```sh
+sort
+```  
 Start an own window to execute a program or command  
-`start`  
+```sh
+start
+```  
 Terminate a process or a application  
-`taskkill`  
+```sh
+taskkill
+```  
 Display applications and related tasks  
-`tasklist`  
+```sh
+tasklist
+```  
 Display/edit the system time  
-`time`  
+```sh
+time
+```  
 Wait any time  
-`timeout`  
+```sh
+timeout
+```  
 Set title for prompt  
-`title`  
+```sh
+title
+```  
 Display operating system version  
-`ver`  
+```sh
+ver
+```  
 Setting time synchronisation/time server/time zone  
-`w32tm`  
+```sh
+w32tm
+```  
 
 ## Network  
 Transfer files to a FTP server  
-`ftp`  
+```sh
+ftp
+```  
 Display file type and mapping  
-`ftype`  
+```sh
+ftype
+```  
 Display MAC address  
-`getmac`  
+```sh
+getmac
+```  
 Display IP network settings  
-`ipconfig`  
+```sh
+ipconfig
+```  
 Configure/control/display network components  
-`netsh`  
+```sh
+netsh
+```  
 Display TCP/IP connections and status  
-`netstat`  
+```sh
+netstat
+```  
 Query the DNS  
-`nslookup`  
+```sh
+nslookup
+```  
 Test the connection to a specific IP address  
-`pathping`  
+```sh
+pathping
+```  
 Pings the network  
-`ping`  
+```sh
+ping
+```  
 Display network routing table, add static routes  
-`route`  
+```sh
+route
+```  
 Displays computer-specific properties and configurations  
-`systeminfo`  
+```sh
+systeminfo
+```  
 Establish Telnet connection  
-`telnet`  
+```sh
+telnet
+```  
 Transfer files to a TFTP server  
-`tftp`  
+```sh
+tftp
+```  
 Trace routes similar to patchping  
-`tracert`  
+```sh
+tracert
+```  
 
 ## Files  
 Display file attributes  
-`attrib`  
+```sh
+attrib
+```  
 Compare file contents  
-`comp`  
+```sh
+comp
+```  
 Display/change file compression  
-`compact`  
+```sh
+compact
+```  
 Copy files  
-`copy`  
-`xcopy`  
+```sh
+copy
+```  
+```sh
+xcopy
+```  
 Compare content of two floppy disks  
-`diskcomp`  
+```sh
+diskcomp
+```  
 Copy floppy disc to another one  
-`diskcopy`  
+```sh
+diskcopy
+```  
 Delete one or more files  
-`erase`  
-`del`  
+```sh
+erase
+```  
+```sh
+del
+```  
 Extract files  
-`expand`  
+```sh
+expand
+```  
 Compare files and display the differences  
-`fc`  
+```sh
+fc
+```  
 Create a new directory  
-`mkdir`  
+```sh
+mkdir
+```  
 Move/rename files  
-`move`  
+```sh
+move
+```  
 Rename files  
-`rename`  
+```sh
+rename
+```  
 Replace files  
-`replace`  
+```sh
+replace
+```  
 Delete directory  
-`rmdir`  
-`rd`  
+```sh
+rmdir
+```  
+```sh
+rd
+```  
 Display folder structure graphically  
-`tree`  
+```sh
+tree
+```  
 Display content of text files  
-`type`  
+```sh
+type
+```  
 
 ## Media  
 Check volumes  
-`chkdsk`  
+```sh
+chkdsk
+```  
 Display/change volume check at startup  
-`chkntfs`  
+```sh
+chkntfs
+```  
 Defragment media  
-`defrag`  
+```sh
+defrag
+```  
 Volume management  
-`diskpart`  
+```sh
+diskpart
+```  
 Display installed devices and their properties  
-`driverquery`  
+```sh
+driverquery
+```  
 Format volumes  
-`format`  
+```sh
+format
+```  
 Change volume name  
-`label`  
+```sh
+label
+```  
 Configure interfaces/devices  
-`mode`  
+```sh
+mode
+```  
 Assign/delete drive mountpoints  
-`mountvol`  
+```sh
+mountvol
+```  
 Monitoring whether volumes are written correctly  
-`verify`  
+```sh
+verify
+```  
 Show volume description and serial numbers of the HDDs  
-`vol`  
-
+```sh
+vol
+```  
 ## Miscellaneous  
 For loop  
-`for`  
+```sh
+for
+```  
 Display group policies  
-`gpresult`  
+```sh
+gpresult
+```  
 Update group policies  
-`gpupdate`  
+```sh
+gpupdate
+```  
 Start performance monitor  
-`perfmon`  
+```sh
+perfmon
+```  
 Change command prompt  
-`prompt`  
+```sh
+prompt
+```  
 Add/read/import/export registry entries  
-`reg`  
+```sh
+reg
+```  
