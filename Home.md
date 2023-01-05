@@ -241,6 +241,46 @@ Delete directory
 ```sh
 rmdir
 ```  
+Remove an empty directory using the rm command.
+```sh
+rm -d
+```	
+Remove a non-empty directory and its content.
+```sh
+rm -r	
+```
+Ignore any prompt when deleting a write-protected file.
+```sh
+rm -f	
+```
+Ignore any prompt when deleting a write-protected non-empty folder.
+```sh
+rm -rf	
+```
+Output a prompt before deleting every file.
+```sh
+rm -i	
+```
+Output a prompt only once before deleting more than three files.
+```sh
+rm -I	
+```
+Wildcard that represents multiple characters.
+```sh
+rm *	
+```
+Wildcard that represents a single character.
+```sh
+rm ?	
+```
+Remove an empty subdirectory and its parent directory.
+```sh
+rmdir -p	
+```
+Print the information that the specified directory was deleted.
+```sh
+rmdir -v	
+```
 ```sh
 rd
 ```  
