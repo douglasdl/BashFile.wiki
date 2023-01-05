@@ -338,6 +338,36 @@ Show volume description and serial numbers of the HDDs
 ```sh
 vol
 ```  
+
+## Mount USB (Linux)
+1. Find what the drive is called (ex: /dev/sdb1)
+```sh
+lsblk
+```
+or
+```sh
+sudo blkid
+```
+or
+```sh
+sudo fdisk -l
+```
+
+2. Create a mount point (optional)
+```sh
+sudo  mkdir /media/usb
+```
+
+3. Mount!
+```sh
+sudo mount /dev/sdb1 /media/usb
+```
+
+4. Unmount after use it
+```sh
+sudo umount /media/usb
+```
+
 ## Miscellaneous  
 For loop  
 ```sh
