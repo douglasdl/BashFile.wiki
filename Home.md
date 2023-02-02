@@ -51,6 +51,11 @@ Show/set date
 ```sh
 date
 ```  
+Show Hardware Clock (RTC)
+```sh
+hwclock --show
+```
+
 List directory content  
 ```sh
 dir
